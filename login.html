@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login | Mental Health Support</title>
+<meta name="description" content="Sign in to your mental health dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/logo.avif" type="image/avif">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#667eea">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand" aria-label="Home">
+      <img src="assets/logo.avif" alt="Mental Health logo" width="36" height="36">
+      <span class="brand-name">Mental Health Support</span>
+    </a>
+
+    <!-- LOGIN PAGE NAV: ONLY LOGIN -->
+    <nav class="site-nav-wrapper" role="navigation" aria-label="Main">
+      <div id="site-nav" class="site-nav">
+        <a href="login.html" aria-current="page">Login</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1" class="container">
+  <div class="login-container">
+    <h2>Login</h2>
+
+    <form id="login-form" novalidate>
+      <label for="email" class="sr-only">Email</label>
+      <input id="email" name="email" type="email" placeholder="Email" required autocomplete="email">
+
+      <div class="password-wrap">
+        <label for="password" class="sr-only">Password</label>
+        <input id="password" name="password" type="password" placeholder="Password" required autocomplete="current-password">
+
+        <button type="button" id="togglePassword" aria-label="Show password">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+          </span>
+        </button>
+      </div>
+
+      <div id="login-error" class="form-error" role="alert"></div>
+
+      <button type="submit" class="btn-primary">Login</button>
+    </form>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Mental Health Support</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

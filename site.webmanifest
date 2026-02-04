@@ -1,0 +1,15 @@
+{
+  "name": "Mental Health Support",
+  "short_name": "MH Support",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#667eea",
+  "icons": [
+    {
+      "src": "assets/logo.avif",
+      "sizes": "64x64",
+      "type": "image/avif"
+    }
+  ]
+}

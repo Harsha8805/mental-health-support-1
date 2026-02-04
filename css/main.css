@@ -1,0 +1,210 @@
+/* Design tokens */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --primary:#128c7e;           /* WhatsApp green */
+  --accent:#25d366;
+  --bg-color:#fde8dc;          /* peachy skin background */
+  --surface:#128c7e;           /* sections */
+  --card:#0b5f59;              /* cards */
+  --text:#ffffff;              /* text on boxes */
+  --muted:#e0f2ef;
+  --success:#16a34a;
+  --danger:#ef6c6c;
+  --radius:12px;
+  --shadow:0 8px 24px rgba(0,0,0,0.18);
+  --container-max:1100px;
+  --fw-regular:400;
+  --fw-medium:600;
+}
+
+html,body{height:100%}
+body{
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;
+  background:var(--bg-color);
+  color:#2b2b2b;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* ❌ WATERMARK REMOVED COMPLETELY */
+body::before{
+  content:none !important;
+}
+
+a{color:var(--primary);text-decoration:none}
+.container{max-width:var(--container-max);margin:0 auto;padding:20px}
+
+/* Header */
+.site-header{background:transparent;padding:12px 0}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;color:var(--primary);font-weight:700}
+.brand img{display:block}
+.brand-name{font-weight:700}
+
+.menu-toggle{
+  display:none;
+  background:var(--surface);
+  border:1px solid rgba(255,255,255,0.15);
+  padding:8px 10px;
+  border-radius:8px;
+  cursor:pointer;
+  color:#fff
+}
+
+.site-nav{display:inline-block}
+.site-nav a{
+  color:var(--primary);
+  margin:0 12px;
+  padding:6px 8px;
+  border-radius:8px
+}
+.site-nav a:hover{background:rgba(18,140,126,0.15)}
+
+/* Main */
+main{padding:20px 0}
+
+/* Hero */
+.hero{margin-bottom:18px;border-radius:12px;overflow:hidden}
+.hero-img{
+  display:block;
+  width:100%;
+  max-height:220px;
+  object-fit:cover;
+  border-radius:12px;
+  box-shadow:var(--shadow)
+}
+
+/* Resource images */
+.resource-img{
+  width:100%;
+  height:auto;
+  max-height:140px;
+  object-fit:contain;
+  border-radius:8px;
+  margin-bottom:10px;
+  display:block;
+  background:#ffffff;
+  padding:6px;
+  border:1px solid rgba(0,0,0,0.08)
+}
+
+/* Sections = WhatsApp green */
+.section{
+  background:var(--surface);
+  padding:22px;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  margin-bottom:18px;
+  color:var(--text)
+}
+
+/* Cards = darker WhatsApp green */
+.card{
+  background:var(--card);
+  padding:16px;
+  border-radius:10px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:flex-start;
+  min-height:160px;
+  margin-bottom:20px;
+  color:#ffffff
+}
+
+.card:last-child{margin-bottom:0}
+
+/* Progress cards */
+.section.progress .card{
+  padding:12px;
+  gap:6px;
+  min-height:120px;
+  margin-bottom:12px
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:16px
+}
+
+/* Forms & Buttons */
+input,textarea,select{
+  width:100%;
+  padding:12px;
+  border:1px solid rgba(0,0,0,0.15);
+  border-radius:10px;
+  font-size:1rem;
+  background:#ffffff;
+  color:#111827
+}
+
+button{
+  background:#075e54;
+  color:#ffffff;
+  padding:10px 14px;
+  border-radius:10px;
+  border:0;
+  cursor:pointer;
+  font-weight:600
+}
+
+button:hover{
+  transform:translateY(-1px);
+  box-shadow:0 6px 14px rgba(0,0,0,0.2)
+}
+
+/* Login */
+.login-container{
+  max-width:400px;
+  margin:40px auto;
+  padding:28px;
+  border-radius:12px;
+  background:var(--surface);
+  box-shadow:var(--shadow);
+  color:#ffffff
+}
+
+.password-wrap{position:relative}
+#togglePassword{
+  position:absolute;
+  right:8px;
+  top:8px;
+  background:transparent;
+  border:0;
+  color:#ffffff;
+  cursor:pointer
+}
+
+.form-error{color:#ffd6d6;margin-top:8px}
+
+/* Footer */
+.site-footer{
+  padding:20px 0;
+  color:#2b2b2b;
+  text-align:center;
+  background:transparent
+}
+
+.site-footer a{color:var(--primary)}
+
+/* Accessibility */
+.skip-link{position:absolute;left:-999px}
+.skip-link:focus{
+  left:10px;
+  top:10px;
+  padding:8px 12px;
+  background:var(--surface);
+  color:#ffffff;
+  border-radius:8px;
+  z-index:1000
+}
+
+:focus{
+  outline:3px solid rgba(18,140,126,0.4);
+  outline-offset:3px
+}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}

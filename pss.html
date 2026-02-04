@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PSS (Perceived Stress)</title>
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">Mental Health</a>
+    <nav class="site-nav-wrapper">
+      <div id="site-nav" class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="assessments.html">Assessments</a>
+        <a href="resources.html">Resources</a>
+        <a href="crisis.html">Crisis</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <h2>PSS (Perceived Stress Scale)</h2>
+  <p class="mb-8">Answer how often you have felt or thought a certain way in the last month.</p>
+  <form id="pss-form" class="section">
+    <div id="questions"></div>
+    <div class="mt-12">
+      <button type="submit">Submit</button>
+      <a href="assessments.html" style="margin-left:12px">Back</a>
+    </div>
+  </form>
+  <div id="result" class="section" aria-live="polite"></div>
+</main>
+<script src="js/assessments.js"></script>
+</body>
+</html>

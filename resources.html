@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resources</title>
+<meta name="description" content="Curated resources to support mental wellbeing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/logo.avif" type="image/avif">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#667eea">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand" aria-label="Home">
+      <img src="assets/logo.avif" alt="Mental Health logo" width="36" height="36" decoding="async" loading="lazy">
+      <span class="brand-name">Mental Health</span>
+    </a>
+    <nav class="site-nav-wrapper" role="navigation" aria-label="Main">
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">☰</button>
+      <div id="site-nav" class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assessments.html">Assessments</a>
+        <a href="resources.html">Resources</a>
+        <a href="crisis.html">Crisis</a>
+        <a href="login.html">Logout</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1" class="container">
+<h2>📚 Resource Library</h2>
+
+<div class="grid resource-grid">
+  <div class="card resource" id="res-anxiety">
+    <img src="assets/images/resource1.jpg" alt="Managing Anxiety" class="resource-img" loading="lazy" decoding="async">
+    <h4>Managing Anxiety</h4>
+    <p>Learn techniques to reduce anxiety.</p>
+    <button class="toggle-details" aria-expanded="false" aria-controls="details-anxiety">Wanna see?</button>
+    <div id="details-anxiety" class="details" hidden aria-hidden="true" role="region">
+      <h5>Therapies</h5>
+      <ul>
+        <li>Cognitive Behavioral Therapy (CBT)</li>
+        <li>Mindfulness-based therapy</li>
+        <li>Relaxation training</li>
+      </ul>
+      <h5>Actions to reduce anxiety</h5>
+      <ul>
+        <li>Practice deep breathing & grounding exercises</li>
+        <li>Limit caffeine and reduce stimulants</li>
+        <li>Schedule brief daily mindfulness or relaxation time</li>
+        <li>Keep a regular sleep and exercise routine</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card resource" id="res-mindfulness">
+    <img src="assets/images/resource2.jpg" alt="Mindfulness Basics" class="resource-img" loading="lazy" decoding="async">
+    <h4>Mindfulness Basics</h4>
+    <p>Introduction to mindfulness practices.</p>
+    <button class="toggle-details" aria-expanded="false" aria-controls="details-mindfulness">Wanna see?</button>
+    <div id="details-mindfulness" class="details" hidden aria-hidden="true" role="region">
+      <h5>Therapies</h5>
+      <ul>
+        <li>Mindfulness-Based Stress Reduction (MBSR)</li>
+        <li>Acceptance and Commitment Therapy (ACT)</li>
+      </ul>
+      <h5>Practice steps</h5>
+      <ul>
+        <li>Start with 5 minutes of mindful breathing daily</li>
+        <li>Try a short body scan or guided meditation</li>
+        <li>Use short consistent exercises to build a routine</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card resource" id="res-stress">
+    <img src="assets/images/resource3.jpg" alt="Coping with Stress" class="resource-img" loading="lazy" decoding="async">
+    <h4>Coping with Stress</h4>
+    <p>Healthy strategies for stress management.</p>
+    <button class="toggle-details" aria-expanded="false" aria-controls="details-stress">Wanna see?</button>
+    <div id="details-stress" class="details" hidden aria-hidden="true" role="region">
+      <h5>Therapies</h5>
+      <ul>
+        <li>Stress management therapy</li>
+        <li>Problem-solving therapy</li>
+        <li>Brief behavioral interventions</li>
+      </ul>
+      <h5>Actions to reduce stress</h5>
+      <ul>
+        <li>Break tasks into smaller steps and schedule breaks</li>
+        <li>Reach out to supportive people</li>
+        <li>Prioritize sleep, hydration, and movement</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<a href="index.html">⬅ Back to Home</a>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Mental Health Support — <a href="resources.html" rel="noopener">Resources</a> • <a href="crisis.html" rel="noopener">Crisis</a></p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
